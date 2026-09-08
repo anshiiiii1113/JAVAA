@@ -1,4 +1,8 @@
 public class inher {
-    public static void 
+    Integer value2=100000;
+    Integer value3=100000;
+    Sytem.out.println("")
+
+    
     
 }
